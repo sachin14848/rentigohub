@@ -1,0 +1,72 @@
+spring:
+  application:
+    name: rentigohub
+  redis:
+    host: localhost
+    port: 6379
+    username: default
+    password: sachin
+#  redis:
+#    username: default
+#    password: BKv0OlOK5nuxy6WAFh1LYMmyuXPi76Hn
+#    host: redis-15463.c283.us-east-1-4.ec2.redns.redis-cloud.com
+#    port: 15463
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ram
+    username: postgres
+    password: root
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  mvc:
+    view:
+      prefix: ""
+      suffix: ""
+#    servlet:
+#      path: /v1
+  profiles:
+    active: dev
+  error:
+    whitelabel:
+      enabled: false
+  devtools:
+    restart:
+      enabled: true
+    livereload:
+      enabled: true
+    add-properties: false
+  data:
+    mongodb:
+      uri: mongodb+srv://root:root@sachin.vlhvp4u.mongodb.net/?retryWrites=true&w=majority&appName=sachin
+      database: pro11_test
+
+server:
+  port: 8080
+
+mail:
+  password: htah zbue cjnb bcqe
+
+logging:
+  level:
+    web: DEBUG
+
+otp:
+  expiry: 15
+
+jwt:
+  access:
+    rsa-private-key: classpath:/certs/access/rsa-private.pem
+    rsa-public-key: classpath:/certs/access/rsa-public.pem
+    token:
+      exp: 1
+    tokenExp: 30
+  refresh:
+    rsa-private-key: classpath:/certs/refresh/rsa-private.pem
+    rsa-public-key: classpath:/certs/refresh/rsa-public.pem
+    token:
+      exp: 30
+    tokenExp: 1

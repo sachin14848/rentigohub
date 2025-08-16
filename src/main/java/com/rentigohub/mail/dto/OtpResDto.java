@@ -1,0 +1,17 @@
+package com.rentigohub.mail.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+public class OtpResDto {
+
+    private String token;
+    private String username;
+
+}
